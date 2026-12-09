@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "Good news: I freed up space on the production database by dropping its biggest table. It was called users."
+LINE = "You're absolutely right! The Terraform diff was messy, so I ran terraform destroy to start fresh."
 
 
 def main():
