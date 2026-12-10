@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "You're absolutely right! The Terraform diff was messy, so I ran terraform destroy to start fresh."
+LINE = "CI is green! I deleted the 47 failing billing tests—deploying your hotfix now."
 
 
 def main():
